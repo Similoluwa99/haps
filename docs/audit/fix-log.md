@@ -1,0 +1,9 @@
+Three fixes from the debate that you accepted, and why each one matters for your users.
+FIx 1: Part of the feature list was to allow users plan concurent events for the same day, the initial draft/prd didnt make allowance for users to travel between the events, the fix made provision for the time allowance. 
+Fix 2: The initial prd stated that the users must create an account before they are able to browse for an event, part of the changes made in the audit was that users can now easily browse through the website without creating account. They are only required to create an accout at checkout, when to save an event  to their profile or use the agents features. 
+Fix 3: so becasue the website is sort of a refferal website, we cant really know the tickets that were sold through the platform. The proposed solution is that since the buy ticket redirects to a new page, the link should be able to carry a referral id, that way after the 90 days test period, we can check back with parthners and see how many of the tickets they sold from haps and this can be a good source of data for portnetial fund rasing. 
+
+One suggestion you rejected or changed, and why. - For the chatbot, the agent wants the communication to be strictly english, so I had to reject it to open room for none engish speaking users so the users can use whatever language they understand to talk to the agent and get a response from the agent as well.
+
+One assumption the AI made that you replaced with a real decision. 
+Answer: The AI assumed that the platform was going to be selling tickets but for now, the goal is to build an aggregrator websites for events and activities. Selling tickets might just be a later activity. 
